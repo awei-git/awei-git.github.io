@@ -1,0 +1,9 @@
+# Local credentials and machine files: never commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.DS_Store
